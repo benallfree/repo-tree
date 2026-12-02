@@ -1,7 +1,6 @@
 .vscode/**
 src/**
 scripts/**
-.cursor/**
 **/*.map
 **/*.ts
 **/*.test.js
